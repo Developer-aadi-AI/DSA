@@ -1,8 +1,6 @@
 class Solution:
     def smallestDivisor(self, nums: list[int], threshold: int) -> int:
-        if sum(nums) <= threshold:
-            return 1
-        low = 2
+        low = 1
         high = max(nums)
         ans = -1
         while low <= high:
