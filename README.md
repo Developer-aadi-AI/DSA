@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Developer-aadi-AI/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Developer-aadi-AI/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Developer-aadi-AI/DSA/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Developer-aadi-AI/DSA/tree/master/0875-koko-eating-bananas) |
 | [1267-count-servers-that-communicate](https://github.com/Developer-aadi-AI/DSA/tree/master/1267-count-servers-that-communicate) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Developer-aadi-AI/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Developer-aadi-AI/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Developer-aadi-AI/DSA/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Developer-aadi-AI/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Developer-aadi-AI/DSA/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Developer-aadi-AI/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/Developer-aadi-AI/DSA/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Developer-aadi-AI/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [3934-smallest-unique-subarray](https://github.com/Developer-aadi-AI/DSA/tree/master/3934-smallest-unique-subarray) |
