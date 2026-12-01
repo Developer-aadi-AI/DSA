@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Developer-aadi-AI/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Developer-aadi-AI/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Developer-aadi-AI/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Developer-aadi-AI/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Developer-aadi-AI/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Developer-aadi-AI/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Developer-aadi-AI/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Developer-aadi-AI/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/Developer-aadi-AI/DSA/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Developer-aadi-AI/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Developer-aadi-AI/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [3934-smallest-unique-subarray](https://github.com/Developer-aadi-AI/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
